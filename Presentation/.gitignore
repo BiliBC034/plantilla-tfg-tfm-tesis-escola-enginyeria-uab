@@ -1,0 +1,14 @@
+# Salida de compilación de LaTeX (beamer)
+.output/
+*.aux
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.vrb
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+# Imágenes intermedias de pdf_to_pptx2.py
+*_paginas/

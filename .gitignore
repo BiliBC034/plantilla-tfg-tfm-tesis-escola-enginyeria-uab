@@ -1,0 +1,12 @@
+# Salida de compilación de LaTeX
+.output/
+
+# Entorno de Python de las figuras
+figuras/venv/
+__pycache__/
+
+# Ajustes personales del agente
+.claude/settings.local.json
+
+# Los PDF de los papers suelen tener copyright: descomenta la línea si tu repo es público
+# papers/**/*.pdf

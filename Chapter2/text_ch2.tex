@@ -1,0 +1,40 @@
+\chapter{Fundamentos teóricos}\label{Ch2:fundamentos}
+\fancyhead[RE]{\slshape \textsf{Capítulo \thechapter .\hspace{1mm} Fundamentos teóricos}}
+\fancyhead[LO]{\slshape \textsf{\nouppercase \rightmark}}
+
+[PENDIENTE: conceptos, modelos y notación necesarios para seguir el resto del trabajo]
+
+\section{Ejemplo de formato}\label{sec:ejemplo}
+% Muestra las convenciones de AGENTS.md y comprueba que la cadena de compilación funciona.
+% Bórrala cuando el texto tenga su primera cita real (sin ninguna \cite, BibTeX da error).
+
+Una oscilación amortiguada de amplitud $A$, frecuencia $f_0$ y constante de tiempo $\tau$ se expresa como
+\begin{equation}\label{eq:ejemplo}
+  x(t) = A\, e^{-t/\tau} \cos\p{2\pi f_0 t}, \qquad t \ge 0.
+\end{equation}
+
+La Figura~\ref{fig:ejemplo} representa la ecuación~\eqref{eq:ejemplo} con los valores de la Tabla~\ref{tab:ejemplo}. La imagen se exporta en formato de documento portátil (\textit{Portable Document Format}, PDF), que conserva la calidad vectorial, y el documento se compone con \LaTeX~\cite{Lamport1994}.
+% Lamport1994, referencia de ejemplo (indica aquí página, ecuación, tabla o figura)
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=0.8\linewidth]{figuras/Chapter2/ejemplo.pdf}
+  \caption[Oscilación amortiguada]{Oscilación amortiguada y su envolvente.}
+  \label{fig:ejemplo}
+\end{figure}
+% Figura propia: figuras/Chapter2/ejemplo.py
+
+\begin{table}[H]
+  \centering
+  \caption{Parámetros de la oscilación de ejemplo.}
+  \label{tab:ejemplo}
+  \begin{tabular}{@{}lcl@{}}
+    \hline
+    Magnitud & Símbolo & Valor \\
+    \hline
+    Amplitud & $A$ & $1$ \\
+    Frecuencia & $f_0$ & $5$~Hz \\
+    Constante de tiempo & $\tau$ & $0{,}5$~s \\
+    \hline
+  \end{tabular}
+\end{table}

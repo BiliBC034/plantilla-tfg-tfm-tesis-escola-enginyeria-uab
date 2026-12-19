@@ -1,0 +1,7 @@
+# Figuras
+matplotlib
+numpy
+scipy
+# Presentación (PDF -> PPTX y notas del orador)
+python-pptx
+PyMuPDF

@@ -1,0 +1,47 @@
+{
+  // El visor y SyncTeX buscan el PDF en .output. Este ajuste NO controla la
+  // build (la receta de abajo no pasa -outdir); solo sirve para localizar la
+  // salida. Debe coincidir con $out_dir de .latexmkrc.
+  "latex-workshop.latex.outDir": "%DIR%/.output",
+
+  // Forzar la compilación a usar latexmk apoyándose ÚNICAMENTE en .latexmkrc:
+  // el modo PDF, las opciones de pdflatex y la carpeta de salida se definen
+  // todos en .latexmkrc, no aquí. La receta ejecuta simplemente "latexmk <doc>".
+  "latex-workshop.latex.tools": [
+    {
+      "name": "latexmkrc",
+      "command": "latexmk",
+      "args": [
+        "%DOC%"
+      ],
+      "env": {}
+    }
+  ],
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "latexmk (latexmkrc)",
+      "tools": [
+        "latexmkrc"
+      ]
+    }
+  ],
+
+  // Compilar automáticamente al GUARDAR el fichero (Ctrl+S) y refrescar el visor.
+  "latex-workshop.latex.autoBuild.run": "onSave",
+  // Abrir el PDF en una pestaña de VS Code (visor integrado); se actualiza solo
+  // tras cada build, así ves los cambios «en vivo». Alternativa: "browser".
+  "latex-workshop.view.pdf.viewer": "tab",
+  // No borrar .aux/.log/.output tras compilar (evita recompilaciones completas
+  // y que el visor pierda el PDF).
+  "latex-workshop.latex.autoClean.run": "never",
+  // SyncTeX: doble clic en el PDF salta al .tex y Ctrl+clic del .tex al PDF.
+  "latex-workshop.synctex.afterBuild.enabled": true,
+
+  // Corrector ortográfico (Code Spell Checker). Añade aquí el vocabulario técnico
+  // de tu trabajo: clic derecho sobre la palabra -> "Add to workspace settings".
+  "cSpell.language": "en,es,es-ES",
+  "cSpell.words": [
+    "Bellaterra",
+    "Enginyeria"
+  ]
+}
