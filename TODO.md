@@ -7,7 +7,7 @@
 ## 1. Antes de redactar
 - [ ] Título, objetivos y capítulos acordados con el director
 - [ ] Papers principales en `papers/`, con su ficha en `papers/KB/` y su entrada en `bibliography.bib`
-- [ ] Normativa de la titulación revisada: extensión, formato, idioma y fechas de entrega
+- [ ] Normativa de la titulación revisada: extensión, formato, idioma, uso de IA y fechas de entrega
 
 ## 2. Redacción
 - [ ] **Ch1 Introducción:** motivación, estado del arte, objetivos y metodología
@@ -29,6 +29,7 @@
 - [ ] Ningún `[PENDIENTE: ...]` en el texto
 - [ ] `python3 tools/check_acronyms.py` sin errores
 - [ ] Todas las citas comprobadas contra su PDF
+- [ ] Apartado de uso de IA (Ch1): párrafo comentado adaptado a lo que se ha hecho de verdad
 - [ ] Portada revisada: título, nombres y fecha
 - [ ] Compilación limpia, sin "??" en referencias ni citas
 

@@ -9,6 +9,7 @@ Si lees esto, la plantilla está **sin inicializar**. Hazlo antes de redactar na
    - tema en 2-3 frases, objetivos y capítulos previstos;
    - qué fuentes tiene ya (los PDF van en `papers/`);
    - si habrá presentación de defensa;
+   - si quiere instalar los MCP y skills recomendados en `README.md` (son de terceros: instala solo los que acepte);
    - si quiere que los commits lleven un trailer de coautoría del agente.
 
    Lo que aún no sepa queda como `[PENDIENTE: ...]`. No te lo inventes.
@@ -25,7 +26,7 @@ Si lees esto, la plantilla está **sin inicializar**. Hazlo antes de redactar na
    python3 tools/check_acronyms.py
    ```
    Si falta alguna herramienta (TeX Live, `latexmk`, Python), dile al usuario qué instalar.
-8. **Reemplaza `README.md`** por uno breve del trabajo (título, autor y cómo compilar). Si el usuario está de acuerdo, conserva la mención a la plantilla.
+8. **Renombra `LICENSE` a `LICENSE-PLANTILLA`**: la MIT cubre la plantilla, no el texto del trabajo. **Reemplaza `README.md`** por uno breve del trabajo (título, autor y cómo compilar). Si el usuario está de acuerdo, conserva la mención a la plantilla.
 9. **Borra este bloque** y comprueba que el `grep` del paso 2 ya no devuelve nada:
    `perl -ni -e 'print unless /^<!-- INIT:START/../^<!-- INIT:END/' AGENTS.md`
 10. Haz el commit `Inicializar plantilla` y resume al usuario lo configurado y lo que queda en `TODO.md`.
@@ -127,6 +128,8 @@ ficheros, haz un commit en local** con los cambios, para que el usuario pueda re
 
 - **Ch1 Introducción.** Contexto y motivación, estado del arte, objetivos y metodología (incluido el
   hardware y software usado y el uso de la inteligencia artificial). [PENDIENTE: argumento y fuentes]
+  - El párrafo de uso de IA está **comentado** en el `.tex`: es una declaración del autor. No lo descomentes
+    hasta que el usuario confirme que describe lo que se ha hecho de verdad.
 - **Ch2 Fundamentos teóricos.** Modelos, conceptos y notación que usa el resto del trabajo.
   [PENDIENTE: argumento y fuentes]
 - **Ch3 Diseño de la solución.** Planteamiento, hipótesis, requisitos y método propuesto.
@@ -171,6 +174,14 @@ herramientas bajo demanda, carga antes sus esquemas (en Claude Code, con `ToolSe
 - `mcp__MCP_DOCKER__fetch`: descargar una URL como markdown. Respeta `robots.txt`: los artículos
   normales de Wikipedia se descargan, pero sus páginas `Special:` (incluida "Citar esta página") y
   la API `/w/` están **bloqueadas**.
+
+**MCP y skills para fuentes y redacción (opcionales).** Si están instalados, úsalos así:
+- Buscar fuentes: MCP `openalex` y `arxiv`, skill `paper-lookup`. Biblioteca del usuario: MCP `zotero`.
+- Leer los PDF: skill `pdf`. Comprobar metadatos y BibTeX: `citation-management`.
+- Redactar: `scientific-writing`. Revisar un capítulo terminado: `peer-review`. Figuras: `scientific-visualization`.
+- **Las reglas de este fichero mandan** sobre las de cualquier skill (idioma, estilo, citas y trazabilidad).
+- Un resultado de búsqueda o un *abstract* **no es una fuente leída**: consigue el PDF, guárdalo en `papers/`,
+  crea su ficha y léelo antes de citarlo. No instales nada sin permiso del usuario.
 
 **Citar un artículo de Wikipedia.** La página oficial "Citar esta página" (la del BibTeX) está
 bloqueada por `robots.txt`, así que **construye tú la entrada `@misc`** con el formato de Wikipedia
