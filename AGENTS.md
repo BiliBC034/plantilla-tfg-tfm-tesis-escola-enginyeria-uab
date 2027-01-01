@@ -255,7 +255,10 @@ Si encuentras un problema, corrígelo y anótalo en `papers/KB/_INDEX.md` (secci
 - **Genera las figuras con scripts de Python** y **guarda el script** (historial reproducible)
   en `figuras/`. Organiza por capítulo en **subcarpetas**: el código y la imagen de salida de
   una figura del Ch2 van en `figuras/Chapter2/` (Ch3 → `figuras/Chapter3/`, etc.).
-- Exporta a **PDF o PNG de alta resolución** (vectorial preferible) en esa misma subcarpeta.
+- Configura las figuras para que usen **la misma familia tipográfica, tamaño y estilo de letra
+  que el documento LaTeX**; cuando sea posible, usa el renderizado de texto de LaTeX para
+  mantener la coincidencia exacta.
+- Exporta **siempre a PDF vectorial** en esa misma subcarpeta para conservar la calidad al ampliarlas.
 - Inclúyelas en el `.tex` con `graphicx` y la ruta desde la raíz (p.ej.
   `\includegraphics{figuras/Chapter2/nombre.pdf}`), con `\caption` y `\label`, y **cita la fuente** si la
   figura reproduce/adapta datos de un paper.
